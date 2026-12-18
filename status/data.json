@@ -4334,10 +4334,478 @@
       "version": "1.0.0",
       "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
       "error": null
+    },
+    {
+      "time": "2026-12-07T01:17:33.191Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 240,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-07T01:17:33.191Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 131,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-07T09:57:04.433Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 220,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-07T09:57:04.433Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 102,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-07T23:46:08.904Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 229,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-07T23:46:08.904Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 129,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-08T08:40:17.450Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 297,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-08T08:40:17.450Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 99,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-08T20:56:27.947Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 562,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-08T20:56:27.947Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 252,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-09T05:34:16.483Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 340,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-09T05:34:16.483Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 69,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-09T19:22:55.050Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 506,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-09T19:22:55.050Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 111,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-10T08:32:43.225Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 268,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-10T08:32:43.225Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 113,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-11T01:56:54.718Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 268,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-11T01:56:54.718Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 118,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-11T17:59:01.469Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 223,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-11T17:59:01.469Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 110,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-12T09:24:38.729Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 340,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-12T09:24:38.729Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 122,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-13T01:29:57.266Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 304,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-13T01:29:57.266Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 122,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-13T14:58:16.931Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 235,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-13T14:58:16.931Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 148,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-14T05:35:19.134Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 208,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-14T05:35:19.134Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 34,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-14T23:21:07.827Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 230,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-14T23:21:07.827Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 121,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-15T16:53:02.512Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 197,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-15T16:53:02.512Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 71,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-16T07:58:40.894Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 470,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-16T07:58:40.894Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 54,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-16T18:51:45.321Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 157,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-16T18:51:45.321Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 208,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T00:39:33.140Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 187,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T00:39:33.140Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 59,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T06:41:41.179Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 874,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T06:41:41.179Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 120,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T13:50:41.594Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 217,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T13:50:41.594Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 120,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T18:43:01.914Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 292,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T18:43:01.914Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 74,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T22:34:33.365Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 559,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-17T22:34:33.365Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 116,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T01:43:28.487Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 332,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T01:43:28.487Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 57,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T07:20:51.200Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 229,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T07:20:51.200Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 134,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T14:06:59.900Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 153,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-18T14:06:59.900Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 42,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
     }
   ],
   "dora": {
-    "deploymentFrequency": 0.02,
+    "deploymentFrequency": 0.01,
     "leadTimeMinutes": 8.966666666666667,
     "changeFailureRate": 0,
     "recoveryMinutes": null,

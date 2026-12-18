@@ -4780,5 +4780,23 @@
     "version": "1.0.0",
     "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
     "error": null
+  },
+  {
+    "time": "2026-12-18T14:06:59.900Z",
+    "environment": "producao",
+    "status": 200,
+    "latencyMs": 153,
+    "version": "1.0.0",
+    "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+    "error": null
+  },
+  {
+    "time": "2026-12-18T14:06:59.900Z",
+    "environment": "homologacao",
+    "status": 200,
+    "latencyMs": 42,
+    "version": "1.0.0",
+    "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+    "error": null
   }
 ]

@@ -5324,6 +5324,150 @@
       "version": "1.0.0",
       "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
       "error": null
+    },
+    {
+      "time": "2026-12-25T02:38:49.388Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 437,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T02:38:49.388Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 118,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T09:34:02.315Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 401,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T09:34:02.315Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 43,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T16:49:22.216Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 209,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T16:49:22.216Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 123,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T21:41:26.217Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 317,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-25T21:41:26.217Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 152,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T01:50:51.585Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 250,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T01:50:51.585Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 81,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T07:51:53.908Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 230,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T07:51:53.908Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 157,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T14:31:57.376Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 216,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T14:31:57.376Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 181,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T19:03:55.032Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 260,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-26T19:03:55.032Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 90,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
     }
   ],
   "dora": {

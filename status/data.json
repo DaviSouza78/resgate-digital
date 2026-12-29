@@ -5594,6 +5594,96 @@
       "version": "1.0.0",
       "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
       "error": null
+    },
+    {
+      "time": "2026-12-28T16:19:37.521Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 244,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-28T16:19:37.521Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 53,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T00:40:31.226Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 211,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T00:40:31.226Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 44,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T07:44:14.944Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 203,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T07:44:14.944Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 44,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T15:59:32.705Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 227,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T15:59:32.705Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 81,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T22:09:06.962Z",
+      "environment": "producao",
+      "status": 200,
+      "latencyMs": 199,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
+    },
+    {
+      "time": "2026-12-29T22:09:06.962Z",
+      "environment": "homologacao",
+      "status": 200,
+      "latencyMs": 85,
+      "version": "1.0.0",
+      "commit": "45fe0f4f3f05276c8bb4850e5c168dfe14c8c34e",
+      "error": null
     }
   ],
   "dora": {
